@@ -1,0 +1,7 @@
+# GitHub Pages: the README is the site.
+title: the informatico
+description: hard, soft and firm wares;
+exclude: [tools]
+defaults:
+  - scope: { path: "" }
+    values: { title: the informatico, image: /img/og.png }
