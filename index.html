@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>the informatico</title>
+<meta name="description" content="hard, soft and firm wares; A television that is already on.">
+<meta name="theme-color" content="#07070a">
+<meta property="og:title" content="the informatico">
+<meta property="og:description" content="hard, soft and firm wares; A television that is already on.">
+<meta property="og:url" content="https://saulofilho.github.io/the-informatico/">
+<meta property="og:image" content="https://saulofilho.github.io/the-informatico/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="tv/icon.svg" type="image/svg+xml">
+<link rel="preload" href="tv/fonts/marquee.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="tv/tv.css">
+</head>
+<body>
+<h1 class="sr">the informatico</h1>
+<canvas id="spill" width="16" height="12" aria-hidden="true"></canvas>
+<main id="set">
+  <div class="recess">
+    <canvas id="bounce" width="16" height="12" aria-hidden="true"></canvas>
+    <button id="screen" aria-label="Screen: sound on or off"><canvas id="tube"></canvas><i class="glass"></i></button>
+  </div>
+  <div class="panel">
+    <i class="grille"></i>
+    <a id="badge" href="https://www.youtube.com/@el-informatico-engineer">the informatico</a>
+    <div class="keys">
+      <a id="yt" class="key wide" href="https://www.youtube.com/@el-informatico-engineer" target="_blank" rel="noopener">YouTube</a>
+      <span class="pair"><button class="key" id="vdn" aria-label="Volume down">−</button><small>VOL</small><button class="key" id="vup" aria-label="Volume up">+</button></span>
+      <span class="pair"><button class="key" id="cdn" aria-label="Channel down">▼</button><small>CH</small><button class="key" id="cup" aria-label="Channel up">▲</button></span>
+      <button class="key" id="power" aria-label="Power" aria-pressed="true"><i></i></button>
+    </div>
+  </div>
+</main>
+<p id="live" class="sr" aria-live="polite"></p>
+<noscript><p class="nojs">This television needs JavaScript. The films are also on <a href="https://www.youtube.com/@el-informatico-engineer">YouTube</a>.</p></noscript>
+<script type="module" src="tv/tv.js"></script>
+</body>
+</html>

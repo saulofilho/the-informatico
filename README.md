@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://www.youtube.com/@el-informatico-engineer"><img src="img/banner.svg" width="100%" alt="the informatico, in pixel letters: hard, soft and firm wares. A winking pixel flower changes colour every two seconds."></a>
+  <a href="https://saulofilho.github.io/the-informatico/"><img src="img/banner.svg" width="100%" alt="the informatico, in pixel letters: hard, soft and firm wares. A winking pixel flower changes colour every two seconds."></a>
 </p>
 
 h3ll0. This is a very small TV station run by a flower. It shows short films about strange machines: a drum machine that thinks it is a detective, a dog that bites malware, a song that fits in 252 bytes.
 
 The films are on YouTube. The machines are real, and most of them run in the tab you have open.
 
-**[▶ Tune in on YouTube](https://www.youtube.com/@el-informatico-engineer)**
+**[▶ Turn on the TV](https://saulofilho.github.io/the-informatico/)** · [Subscribe on YouTube](https://www.youtube.com/@el-informatico-engineer?sub_confirmation=1)
 
 ## Tonight's programme
 
@@ -79,7 +79,9 @@ She came in with the rain. The FM-1 was on the desk: brushes, upright bass, elec
 
 **When is the next film?** When it's rendered. [Subscribe](https://www.youtube.com/@el-informatico-engineer?sub_confirmation=1) and the flower will tell you.
 
-**Is there a website?** You have scrolled through all of it.
+**Is there a website?** Yes, and it is [a television](https://saulofilho.github.io/the-informatico/). It is already on. Click the screen for sound, press ↑ ↓ or 1–6 to change channel, ← → for volume, F to fill the room. On a phone, swipe the screen.
+
+**Is it a real CRT?** It is a simulated one: the films go through a weak signal, an electron beam and a phosphor mask, borrowed from [GENERATION LOSS](https://github.com/saulofilho/generation-loss). It needs WebGPU for that; without it you get a plainer set.
 
 **Who does this?** [Saulo Filho](https://github.com/saulofilho), an engineer. More machines are kept there.
 
