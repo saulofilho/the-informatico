@@ -12,6 +12,7 @@ The films are on YouTube. The machines are real, and most of them run in the tab
 
 | CH | Film | Ware | Runs for |
 |:--:|:--|:--|--:|
+| 07 | [WEB-GALAXY](#ch-07--web-galaxy) | soft, mostly empty space | 0:34 |
 | 06 | [h3ll0](#ch-06--h3ll0) | soft, slightly wilted | 0:10 |
 | 05 | [Medieval Monsters Sounds](#ch-05--medieval-monsters-sounds) | firm | 0:30 |
 | 04 | [GL!TCH](#ch-04--gltch) | firm, on and off | 0:30 |
@@ -22,6 +23,14 @@ The films are on YouTube. The machines are real, and most of them run in the tab
 Click any picture to watch the film with its sound on. The sound is half the point.
 
 ---
+
+## CH 07 · WEB-GALAXY
+
+<a href="https://youtu.be/aiekK9zHClk"><img src="img/webgalaxy.gif" width="100%" alt="The Milky Way in pixel art, tilting up from its reflection in still water"></a>
+
+You are here. It is a small orange dot, and it is not the important one. The film falls from the whole Milky Way to the rings of Saturn in thirty-four seconds, which is faster than light and also faster than most buses. The planets are where they really are. The comet is due in July 2061.
+
+[Watch](https://youtu.be/aiekK9zHClk) · [Fly it in the browser](https://saulofilho.github.io/WEB-GALAXY/) · [Source](https://github.com/saulofilho/WEB-GALAXY)
 
 ## CH 06 · h3ll0
 
@@ -79,7 +88,7 @@ She came in with the rain. The FM-1 was on the desk: brushes, upright bass, elec
 
 **When is the next film?** When it's rendered. [Subscribe](https://www.youtube.com/@el-informatico-engineer?sub_confirmation=1) and the flower will tell you.
 
-**Is there a website?** Yes, and it is [a television](https://saulofilho.github.io/the-informatico/). It is already on. Click the screen for sound, press ↑ ↓ or 1–6 to change channel, ← → for volume, F to fill the room. On a phone, swipe the screen.
+**Is there a website?** Yes, and it is [a television](https://saulofilho.github.io/the-informatico/). It is already on. Click the screen for sound, press ↑ ↓ or 1–7 to change channel, ← → for volume, F to fill the room. On a phone, swipe the screen.
 
 **Is it a real CRT?** It is a simulated one: the films go through a weak signal, an electron beam and a phosphor mask, borrowed from [GENERATION LOSS](https://github.com/saulofilho/generation-loss). It needs WebGPU for that; without it you get a plainer set.
 

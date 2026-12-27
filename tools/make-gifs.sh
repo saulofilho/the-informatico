@@ -12,6 +12,7 @@ gif() { # name colours filter ffmpeg-inputs...
     -loop 0 "$O/$name.gif" || echo "failed: $name"
 }
 
+gif webgalaxy 32 "[0]fps=8,$W" -ss 0.5 -t 6.5 -i $P/web-galaxy/build/film/web-galaxy-film.mp4 &
 gif medieval  32 "[0]fps=10,$W" -ss 1 -t 7 -i $P/medieval-monsters-sounds-fm1/build/film/mm-sounds-film.mp4 &
 gif glitch    32 "[0]fps=10,$W" -ss 1 -t 7 -i $P/glitch/build/film/glitch-film.mp4 &
 gif germinate 16 "[0]fps=10,$W" -ss 0 -t 7 -i $P/germinate-c64/build/film/germinate-film.mp4 &

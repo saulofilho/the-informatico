@@ -1,5 +1,6 @@
 // The programme. To add a film: make films/<file>.mp4 (tools/make-films.sh) and put a line here; the TV tunes to the first one.
 export const CHANNELS = [
+  { n: 7, title: "WEB-GALAXY", file: "webgalaxy", yt: "aiekK9zHClk" },
   { n: 6, title: "h3ll0", file: "h3ll0", yt: "OjCXvtObfMU" },
   { n: 5, title: "Medieval Monsters Sounds", file: "medieval", yt: "JVdEtGsjPWA" },
   { n: 4, title: "GL!TCH", file: "glitch", yt: "1IOzHt5pfNU" },

@@ -7,6 +7,7 @@ film() { # name input fps
   ffmpeg -v error -y -i "$2" -vf "fps=$3,scale=640:-2:flags=lanczos,format=yuv420p" -c:v libx264 -preset slow -crf 21 -threads 3 \
     -c:a aac -b:a 128k -ac 2 -movflags +faststart "films/$1.mp4" || echo "failed: $1"
 }
+film webgalaxy $P/web-galaxy/build/film/web-galaxy-film.mp4 30 &
 film h3ll0     $P/films/style-b-flower/build/flower-style-b.mp4 24 &
 film medieval  $P/medieval-monsters-sounds-fm1/build/film/mm-sounds-film.mp4 25 &
 film glitch    $P/glitch/build/film/glitch-film.mp4 25 &
